@@ -1,95 +1,269 @@
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-.container{
-    width: 1216px;
-    padding: 0 20px;
-    margin: 0 auto;
+.container {
+  width: 1280px;
+  padding: 0 20px;
+  margin: 0 auto;
 }
 
 .header-box {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.ul{
-    display: flex;
-    list-style-type: none;
-    padding-left: 0;
-    margin: 0;
-    gap: 25px;
+.ul {
+  display: flex;
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+  gap: 25px;
 }
 
-.a{
-        text-decoration: none;
-        color: #141414;
-        justify-content: flex-start;
+.a {
+  text-decoration: none;
+  color: #141414;
+  justify-content: flex-start;
 }
 
-
-.img{
-    width: 517px;
-    height: 429px;
+.img {
+  width: 517px;
+  height: 429px;
 }
 
-.div{
-    display: flex; 
+.div {
+  display: flex;
 }
 
-.btn{
-    border: none;
-    background-color: #FAF3E7;
-    color: #FC8A11;
-    border-radius: 50%  ;
+.btn {
+  border: none;
+  background-color: #faf3e7;
+  color: #fc8a11;
+  border-radius: 50%;
 }
 
-
-.section1{
-    background-color: #A1C487;
+.section1 {
+  background-color: #a1c487;
 }
 
 .text-box {
-    width: 672px;
+  width: 672px;
 }
 
-.header{
-    background-color: #FFFFFF;
+.header {
+  background-color: #ffffff;
 }
 
 .name-wrapper {
-    display: flex;
+  display: flex;
 }
 
-.btn1{
-    padding: 12px 32px;
-    border: none;
-    border: 1px solid white;
-    background-color: transparent;
+.btn1 {
+  padding: 12px 32px;
+  border: none;
+  border: 1px solid white;
+  background-color: transparent;
 }
 
 .site-name {
-    font-size: 64px;
-    color: white;
+  font-size: 64px;
+  color: white;
 }
 
 .btn-wrapper {
-    display: flex;
-    justify-content: flex-end;
+  display: flex;
+  justify-content: flex-end;
 }
 
-.p{
-    display: flex;
-    justify-content:first baseline;
-    align-self: start;
-    color: #FFFFFF;
+.p {
+  display: flex;
+  justify-content: first baseline;
+  align-self: start;
+  color: #ffffff;
 }
 
-.btn2{
-    border: none;
-    background-color: #FFFFFF;
+.btn2 {
+  border: none;
+  background-color: #ffffff;
+}
+
+.div-starosta {
+  width: 1216px;
+  display: flex;
+}
+.div-starshiy {
+  width: 614px;
+}
+
+.h2 {
+  font-size: 48px;
+}
+
+.div-standart {
+  width: 353px;
+}
+
+.div-tipical {
+  width: 294px;
+}
+
+.div-normal {
+  display: flex;
+}
+
+.divv {
+  display: flex;
+}
+
+.divchichek {
+  width: 512px;
+}
+
+.h22 {
+  font-size: 40px;
+}
+
+.btn3 {
+  border: none;
+  border: 1px solid #a1c487;
+  border-radius: 50%;
+  background-color: #a1c487;
+}
+
+.s {
+  padding: 124px 0;
+  background-color: #faf3e7;
+}
+
+.divchichek-starshiy {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dich {
+  width: 512px;
+}
+
+.btn-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.h222 {
+  font-size: 40px;
+}
+
+.clas {
+  width: 624px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.pp {
+  font-size: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.diiiv {
+  display: flex;
+}
+
+.section-ul {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.ul-li {
+  display: flex;
+  flex-direction: column;
+  width: 389px;
+  background-color: #eaf7e5;
+  padding: 64px 24px 24px 24px;
+  border-radius: 20px;
+}
+
+.li-img {
+  width: 321px;
+  height: 245px;
+  margin-inline: 10px;
+}
+
+.li-name {
+  font-weight: 700;
+  font-size: 32px;
+  color: #141414;
+}
+
+.li-span {
+  font-weight: 400;
+  font-size: 18px;
+  color: #141414;
+}
+
+.li-spans {
+  font-weight: 500;
+  font-size: 18px;
+  color: #141414;
+}
+
+.buy-btn {
+  width: 114px;
+  height: 114px;
+  background-image: url("./btn\ \(1\).svg");
+  border: none;
+  background-color: transparent;
+  background-size: cover;
+  background-position: center;
+  display: block;
+  margin: 0 auto;
+}
+
+.divc {
+  width: 437;
+  font-weight: 500;
+  font-size: 40px;
+}
+
+.divvv{
+  display: flex;
+}
+
+.section-222222222222222222222222222222222222{
+  background-color: #FAF3E7;
 }
 
 
+.h2222{
+  font-weight: 500;
+  font-size: 48px;
+}
 
+.divchichekdiv{
+  width: 500px;
+}
+
+.div-p{
+    width: 440px;
+    
+}
+
+.btnn{
+  border: none;
+  background-color: #FC8A11;
+  color: #FFFFFF;
+  border-radius: 10px;
+}
+
+.glovar{
+  display: flex;
+}
